@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+commands_history.txt
+.DS_Store
+
+weights/
+debug_tensor_output.jpg
