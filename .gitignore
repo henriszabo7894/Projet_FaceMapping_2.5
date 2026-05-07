@@ -9,3 +9,5 @@ commands_history.txt
 
 weights/
 debug_tensor_output.jpg
+audio/
+output/
